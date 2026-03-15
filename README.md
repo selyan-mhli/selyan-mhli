@@ -1,42 +1,57 @@
-# Selyan Mouhali
+<div align="center">
 
-**AI & Software Engineering** · UTT (Université de Technologie de Troyes)
+# Selyan · Mouhali
 
-Building intelligent systems at the intersection of AI, computer vision, IoT, and real-world industrial applications.
+`// AI · Computer Vision · Systems Engineering`
+
+**UTT — Université de Technologie de Troyes · Troyes, France**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/selyan-mouhali)
+[![Email](https://img.shields.io/badge/selyan.mouhali%40utt.fr-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:selyan.mouhali@utt.fr)
+![Open to opportunities](https://img.shields.io/badge/status-open%20to%20opportunities-2ea44f?style=flat-square)
+![Visitors](https://komarev.com/ghpvc/?username=selyan-mhli&style=flat-square&color=6e40c9)
+
+</div>
 
 ---
 
-### What I build
+I build systems that make sense of the physical world — from industrial AI and computer vision pipelines to full-stack web products shipped to real clients. Currently at UTT, focused on turning raw sensor data into production-ready decisions.
 
-- 🏭 **AI for industry** — Computer vision and predictive models for waste stream optimization ([NATRAN](https://github.com/selyan-mhli/projet_Natran))
-- 🎮 **Software systems** — Design-pattern-driven applications with clean architecture ([Jest Card Game](https://github.com/selyan-mhli/Projet_LO02))
-- 🌐 **Web products** — Full-stack sites shipped to real clients ([Rotisserie des Dentelles](https://github.com/selyan-mhli/site-rotisserie))
+---
 
-### Current focus
+## Stats
 
-- Applied AI: computer vision, predictive modeling, sensor fusion
-- Systems thinking: building end-to-end pipelines from data to decision
-- Software engineering: clean architecture, TypeScript, Python, Java
+<div align="center">
 
-### Tech stack
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=selyan-mhli&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=selyan-mhli&layout=compact&theme=github_dark&hide_border=true&langs_count=6" />
 
-```
-AI/ML        Python · Computer Vision · Predictive Modeling · IoT Sensors
-Frontend     React · TypeScript · Tailwind CSS · Three.js · Vite
-Backend      Java · Node.js
-Tools        Git · Linux · LaTeX · Figma
-```
+</div>
 
-### Selected projects
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=selyan-mhli&theme=github-dark-blue&hide_border=true&date_format=j%20M%5B%20Y%5D" />
+
+</div>
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=selyan-mhli&theme=darkhub&no-frame=true&no-bg=true&column=6&margin-w=4" />
+
+</div>
+
+---
+
+## Selected projects
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**NATRAN**](https://github.com/selyan-mhli/projet_Natran) | AI-powered waste sorting for pyro-gasification optimization | React · TS · Three.js · Recharts |
-| [**Jest Card Game**](https://github.com/selyan-mhli/Projet_LO02) | MVC card game with AI strategies and design patterns | Java · Swing · Strategy/Visitor/Observer |
-| [**Rotisserie des Dentelles**](https://github.com/selyan-mhli/site-rotisserie) | Production site with online ordering for a real client | HTML · CSS · JS · Netlify |
-| [**NextProtect Theme**](https://github.com/selyan-mhli/site_shopify) | Custom Shopify theme with modern tooling | TypeScript · Vite · Tailwind · GSAP |
+| [**NATRAN**](https://github.com/selyan-mhli/projet_Natran) | AI-powered waste sorting for pyro-gasification optimization | `React` `TypeScript` `Three.js` `Recharts` |
+| [**Jest Card Game**](https://github.com/selyan-mhli/Projet_LO02) | MVC card game with AI strategies and design patterns | `Java` `Swing` `Strategy/Observer` |
+| [**Rotisserie des Dentelles**](https://github.com/selyan-mhli/site-rotisserie) | Production site with online ordering — live client | `HTML` `CSS` `JS` `Netlify` |
+| [**NextProtect Theme**](https://github.com/selyan-mhli/site_shopify) | Custom Shopify theme with modern tooling | `TypeScript` `Vite` `Tailwind` `GSAP` |
 
-### Let's connect
+---
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/selyan-mouhali)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:selyan.mouhali@utt.fr)
+## What I'm working on
+```text
